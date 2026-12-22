@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Crônicas de Hyrule — FanPage editorial e livro digital interativo de The Legend of Zelda: Ocarina of Time." />
+  <title>The Legend of Zelda Ocarina of Time</title>
+  <link rel="shortcut icon" href="imagens/triforce.png" type="image/x-icon">
+
+  <!-- Tipografia Editorial: Cinzel, Lora e Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra de progresso de leitura -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Cabeçalho / Navegação -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Crônicas de Hyrule — The Legend of Zelda: Ocarina of Time">
+  <div class="brand-logo-wrapper">
+    <img 
+      src="imagens/logo.png" 
+      alt="Logo The Legend of Zelda: Ocarina of Time" 
+      class="brand-logo-img" 
+      loading="eager"
+    />
+  </div>
+  
+</a>
+
+      <!-- Botão Hambúrguer (Mobile) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navegação das 3 Abas -->
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <button class="nav-tab active" data-tab="historia" type="button">História</button>
+        <button class="nav-tab" data-tab="personagens" type="button">Personagens</button>
+        <button class="nav-tab" data-tab="detonado" type="button">Detonado</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Principal -->
+  <section class="hero" id="topo">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>The Legend of Zelda:<br />Ocarina of Time</h1>
+      <div class="ornament" aria-hidden="true">
+        <span></span><i>◆</i><span></span>
+      </div>
+      <p class="hero-lead">
+        Entre sombras, templos esquecidos e sete anos de silêncio, acompanhe a história completa de Link para impedir que a Triforce caia nas mãos de Ganondorf e salvar Hyrule.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-jump="historia" type="button">Começar Leitura</button>
+        <button class="btn btn-outline" data-jump="detonado" type="button">Abrir Detonado</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conteúdo Principal -->
+  <main class="container main-content">
+    <!-- =====================================
+         ABA 1: HISTÓRIA (LIVRO DIGITAL)
+    ====================================== -->
+    <section class="tab-panel active" id="historia" aria-labelledby="title-historia">
+      <div class="section-header">
+        <h2 id="title-historia">História Completa</h2>
+        <div class="ornament dark" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+      </div>
+
+      <div class="spoiler-banner">
+        <strong>Aviso de Spoiler:</strong> Esta história conta a jornada completa de Link, da infância em Kokiri Forest ao desfecho da Era Adulta.
+      </div>
+
+      <figure class="editorial-figure">
+        <div class="img-frame ratio-16-9">
+          <img
+            src="imagens/link_hyrule.png"
+            alt="Arte ilustrativa de Link em Hyrule"
+            loading="lazy"
+          />
+        </div>
+        <figcaption></figcaption>
+      </figure>
+
+      <article class="chapter-list">
+        <!-- Capítulo 1 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. I • Kokiri Forest</span>
+          <h3>O Garoto Sem Fada</h3>
+          <p class="dropcap">
+            Em meio à neblina eterna da Kokiri Forest, todas as crianças têm um brilho azul ao seu redor: sua fada guardiã. Todas, menos Link. Marcado como o "estranho" da vila, ele carrega no silêncio o peso de não pertencer àquele lugar — e no sono, o pesadelo recorrente de um castelo sob tempestade, uma garota em fuga e um cavaleiro negro com olhar de brasa.
+          </p>
+          <p>
+            Tudo muda no dia em que a Grande Árvore Deku envia a fada Navi para buscá-lo. Mesmo assustado e usando apenas uma espada de madeira e um escudo improvisado, Link atravessa as entranhas corrompidas da árvore e vence Queen Gohma. Antes de silenciar para sempre, a árvore entrega a Esmeralda Kokiri e revela a verdade: um homem do deserto chamado Ganondorf quer quebrar o equilíbrio de Hyrule.
+          </p>
+          <p>
+            Na despedida da floresta, Saria, sua melhor amiga, entrega a Link uma ocarina simples e sorri para esconder a tristeza. É o primeiro adeus de muitos.
+          </p>
+        </section>
+
+        <!-- Capítulo 2 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. II • Castelo de Hyrule</span>
+          <h3>O Encontro no Jardim</h3>
+          <p class="dropcap">
+            Ao sair da floresta pela primeira vez, Link descobre o tamanho do mundo: a imensidão verde de Hyrule Field, o barulho da praça do mercado e as muralhas brancas do Castelo de Hyrule. Nos jardins reais, ele finalmente encontra a garota dos seus pesadelos: a Princesa Zelda.
+          </p>
+          <p>
+            Pela janela do pátio, os dois observam Ganondorf, líder dos Gerudo, ajoelhar-se diante do Rei de Hyrule e jurar lealdade com um sorriso frio. Ninguém na corte acredita na princesa. Só Link acredita. Zelda confia a ele uma missão desesperada: reunir as três Pedras Espirituais antes que Ganondorf abra o caminho para o Reino Sagrado e tome a Triforce.
+          </p>
+        </section>
+
+        <!-- Capítulo 3 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. III • Death Mountain & Zora's Domain</span>
+          <h3>Promessas de Fogo e Água</h3>
+          <p class="dropcap">
+            Para salvar um reino que mal conhece, Link precisa conquistar a confiança de povos orgulhosos. Na Montanha da Morte, ao ver Link dançar e tocar a música de Saria, Darunia reconhece no garoto a coragem de um irmão. Link desce à Dodongo's Cavern, derrota King Dodongo e recebe o Rubi Goron.
+          </p>
+          <p>
+            Nos domínios cristalinos dos Zora, o desafio é a orgulhosa Princesa Ruto. Dentro do ventre de Lord Jabu-Jabu, os dois superam o medo juntos até derrotar Barinade. Como prova de gratidão — e de um noivado inesperado que deixa Link completamente sem jeito — Ruto entrega a Safira Zora.
+          </p>
+        </section>
+
+        <!-- Capítulo 4 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. IV • Temple of Time</span>
+          <h3>O Dia em que a Infância Acabou</h3>
+          <p class="dropcap">
+            Com as três pedras em mãos, Link corre de volta ao castelo, mas é tarde demais. Zelda foge a cavalo com Impa sob chuva torrencial, lançando a Ocarina do Tempo na água para que ela não caia nas mãos de Ganondorf. Com um único gesto de magia, o tirano derruba Link e ri da ousadia do menino.
+          </p>
+          <p>
+            Recuperando a ocarina, Link abre o Templo do Tempo e segura o punho da Master Sword. No instante em que a lâmina se ergue, a luz engole tudo. Jovem demais para carregar o título de Herói do Tempo, seu corpo é selado por sete anos.
+          </p>
+        </section>
+
+        <!-- Capítulo 5 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. V • Era Adulta</span>
+          <h3>Um Mundo de Cinzas</h3>
+          <p class="dropcap">
+            Quando Link abre os olhos, a criança se foi. O Sábio Rauru explica o preço daqueles sete anos: enquanto Link dormia, Ganondorf tocou a Triforce. Como seu coração não era equilibrado, ele ficou apenas com a Triforce do Poder e mergulhou a terra em ruínas.
+          </p>
+          <p>
+            Ao sair do templo, a cidade alegre de sua infância está em escombros. É nesse vazio que surge Sheik, um misterioso sobrevivente do clã Sheikah que toca harpa e ensina canções antigas, guiando Link sem nunca revelar o rosto por inteiro.
+          </p>
+        </section>
+
+        <!-- Capítulo 6 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. VI • Os Cinco Templos</span>
+          <h3>O Fardo de Despertar os Sábios</h3>
+          <p class="dropcap">
+            Para enfrentar Ganondorf, Link precisa despertar os Sábios aprisionados nos templos corrompidos — e cada vitória exige uma despedida definitiva. Na Floresta, Saria desperta após a queda de Phantom Ganon. No Fogo, Darunia vence ao lado do amigo contra o dragão Volvagia. Na Água, Ruto honra seu povo após a batalha contra Morpha.
+          </p>
+          <p>
+            Por fim, enfrentando os horrores do Templo da Sombra (Bongo Bongo) e as areias do deserto até o Templo do Espírito (Twinrova), Link desperta os últimos Sábios — entre eles a corajosa guerreira Gerudo Nabooru.
+          </p>
+        </section>
+
+        <!-- Capítulo 7 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. VII • A Revelação</span>
+          <h3>A Verdade Sob o Véu</h3>
+          <p class="dropcap">
+            De volta ao Templo do Tempo, Sheik deixa cair o disfarce: era a Princesa Zelda o tempo todo, sobrevivendo nas sombras por sete anos para proteger a Triforce da Sabedoria. A alegria do reencontro dura segundos. Um cristal mágico aprisiona Zelda e a arrasta para o alto da torre de Ganondorf.
+          </p>
+        </section>
+
+        <!-- Capítulo 8 -->
+        <section class="chapter">
+          <span class="chapter-num">CAP. VIII • Ganon's Castle</span>
+          <h3>O Último Acorde &amp; O Tempo Devolvido</h3>
+          <p class="dropcap">
+            Guiado pelo órgão sombrio que ecoa na torre, Link rebate as esferas de energia de Ganondorf até que as Flechas de Luz de Zelda rompam sua guarda. Na fuga em ruínas, o tirano ergue-se como a fera Ganon. Sem espaço para medo, Link crava a Master Sword para selar o mal.
+          </p>
+          <p>
+            Acima das nuvens, Zelda percebe o que o destino roubou do herói. Com lágrimas nos olhos, toca a Ocarina do Tempo para devolver Link à sua infância. No pátio silencioso do castelo, o pequeno Link para diante da pequena Zelda: uma história termina ali; outra acaba de começar.
+          </p>
+        </section>
+      </article>
+    </section>
+
+    <!-- =====================================
+         ABA 2: PERSONAGENS
+    ====================================== -->
+    <section class="tab-panel" id="personagens" aria-labelledby="title-personagens">
+      <div class="section-header">
+        <span class="section-kicker">Dramatis Personae</span>
+        <h2 id="title-personagens">Personagens de Hyrule</h2>
+        <div class="ornament dark" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+      </div>
+
+      <!-- Filtros por facção -->
+      <div class="filter-bar" role="group" aria-label="Filtrar personagens por núcleo">
+        <button class="filter-btn active" data-filter="todos" type="button">Todos</button>
+        <button class="filter-btn" data-filter="herois" type="button">Heróis</button>
+        <button class="filter-btn" data-filter="aliados" type="button">Aliados</button>
+        <button class="filter-btn" data-filter="sabios" type="button">Sábios</button>
+        <button class="filter-btn" data-filter="antagonistas" type="button">Antagonistas</button>
+      </div>
+
+      <div class="cards-grid" id="characterGrid">
+        <!-- Link -->
+        <article class="char-card" data-group="herois">
+          <div class="img-frame ratio-4-3">
+            <img src="imagens/link.jpg" alt="Link, o Herói do Tempo" loading="lazy" />
+          </div>
+          <div class="char-body">
+            <span class="badge">Herói • Triforce da Coragem</span>
+            <h3>Link</h3>
+            <p>Criado entre os Kokiri sem uma fada, descobre ser o escolhido da Master Sword. Atravessa sete anos de silêncio para restaurar o equilíbrio de Hyrule.</p>
+          </div>
+        </article>
+
+        <!-- Zelda / Sheik -->
+        <article class="char-card" data-group="herois">
+          <div class="img-frame ratio-4-3">
+            <img src="imagens/sheik.jpg" alt="Princesa Zelda / Sheik" loading="lazy" />
+          </div>
+          <div class="char-body">
+            <span class="badge">Heroína • Triforce da Sabedoria</span>
+            <h3>Zelda / Sheik</h3>
+            <p>A herdeira profética de Hyrule. Sob o disfarce do guerreiro Sheik, sobreviveu sete anos nas sombras ensinando melodias sagradas ao herói.</p>
+          </div>
+        </article>
+
+        <!-- Navi -->
+        <article class="char-card" data-group="aliados">
+          <div class="img-frame ratio-4-3">
+            <img src="imagens/fada navi.jpg" alt="Navi, fada guardiã" loading="lazy" />
+          </div>
+          <div class="char-body">
+            <span class="badge">Aliada • Floresta Kokiri</span>
+            <h3>Navi</h3>
+            <p>Enviada pela Grande Árvore Deku para guiar Link. Sua luz azul marca inimigos e segredos, sendo a voz constante ao longo da jornada.</p>
+          </div>
+        </article>
+
+        <!-- Rauru -->
+        <article class="char-card" data-group="sabios">
+        <div class="img-frame ratio-4-3">
+            <img src="imagens/rauru.jpg" alt="Rauru, o Sábio da Luz" loading="lazy" />
+        </div>
+        <div class="char-body">
+            <span class="badge">Sábio da Luz • Reino Sagrado</span>
+            <h3>Rauru</h3>
+            <p>Guardião antigo do Templo do Tempo e primeiro a despertar. Explica a Link o selo de sete anos e a divisão da Triforce após a ascensão de Ganondorf.</p>
+
+            <div class="sage-medallion">
+            <img src="imagens/medalhao rauru.jpg" alt="Medalhão da Luz" loading="lazy" />
+            <span>Medalhão da Luz</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- Saria -->
+        <article class="char-card" data-group="sabios">
+        <div class="img-frame ratio-4-3">
+            <img src="imagens/saria.jpg" alt="Saria, Sábia da Floresta" loading="lazy" />
+        </div>
+        <div class="char-body">
+            <span class="badge">Sábia da Floresta</span>
+            <h3>Saria</h3>
+            <p>A melhor amiga de infância de Link. Entrega a primeira ocarina e desperta no Templo da Floresta para ajudar a selar Ganondorf.</p>
+
+            <div class="sage-medallion">
+            <img src="imagens/medalaho floresta.jpg" alt="Medalhão da Floresta" loading="lazy" />
+            <span>Medalhão da Floresta</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- Darunia -->
+        <article class="char-card" data-group="sabios">
+        <div class="img-frame ratio-4-3">
+            <img src="imagens/darunia.jpg" alt="Darunia, Sábio do Fogo" loading="lazy" />
+        </div>
+        <div class="char-body">
+            <span class="badge">Sábio do Fogo • Goron</span>
+            <h3>Darunia</h3>
+            <p>Líder corajoso e de coração mole dos Gorons. Reconhece Link como irmão jurado e enfrenta o dragão Volvagia para proteger seu povo.</p>
+
+            <div class="sage-medallion">
+            <img src="imagens/medalhao fogo.jpg" alt="Medalhão do Fogo" loading="lazy" />
+            <span>Medalhão do Fogo</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- Ruto -->
+        <article class="char-card" data-group="sabios">
+        <div class="img-frame ratio-4-3">
+            <img src="imagens/princesa ruto.jpg" alt="Princesa Ruto, Sábia da Água" loading="lazy" />
+        </div>
+        <div class="char-body">
+            <span class="badge">Sábia da Água • Zora</span>
+            <h3>Princesa Ruto</h3>
+            <p>Determinada e orgulhosa, entrega a Safira Zora na infância e deixa o conforto do trono para honrar seu destino no Templo da Água.</p>
+
+            <div class="sage-medallion">
+            <img src="imagens/medalhao agua.jpg" alt="Medalhão da Água" loading="lazy" />
+            <span>Medalhão da Água</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- Impa -->
+        <article class="char-card" data-group="sabios">
+        <div class="img-frame ratio-4-3">
+            <img src="imagens/impa.jpg" alt="Impa, Sábia das Sombras" loading="lazy" />
+        </div>
+        <div class="char-body">
+            <span class="badge">Sábia das Sombras • Sheikah</span>
+            <h3>Impa</h3>
+            <p>Protetora fiel da família real e mentora de Zelda. Ajuda na fuga do castelo, ensina a canção de teleporte do Templo das Sombras e assume seu posto como Sábia.</p>
+
+            <div class="sage-medallion">
+            <img src="imagens/medalaho sombra.jpg" alt="Medalhão das Sombras" loading="lazy" />
+            <span>Medalhão das Sombras</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- Nabooru -->
+        <article class="char-card" data-group="sabios">
+        <div class="img-frame ratio-4-3 is-render">
+            <img src="imagens/nabooru.jpg" alt="Nabooru, Sábia do Espírito" loading="lazy" />
+        </div>
+        <div class="char-body">
+            <span class="badge">Sábia do Espírito • Gerudo</span>
+            <h3>Nabooru</h3>
+            <p>Guerreira honrada que se recusou a servir à tirania de Ganondorf. Desperta como Sábia do Espírito no coração do deserto.</p>
+
+            <div class="sage-medallion">
+            <img src="imagens/medalhao do espiritu.jpg" alt="Medalhão do Espírito" loading="lazy" />
+            <span>Medalhão do Espírito</span>
+            </div>
+        </div>
+        </article>
+
+        <!-- Ganondorf -->
+        <article class="char-card" data-group="antagonistas">
+          <div class="img-frame ratio-4-3">
+            <img src="imagens/ganondorf.jpg" alt="Ganondorf, o antagonista" loading="lazy" />
+          </div>
+          <div class="char-body">
+            <span class="badge badge-dark">Antagonista • Triforce do Poder</span>
+            <h3>Ganondorf</h3>
+            <p>Rei dos Gerudo e usurpador de Hyrule. Obcecado pelo poder absoluto, corrompeu os templos sagrados e assumiu a forma bestial Ganon na batalha final.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================
+         ABA 3: DETONADO (REVISTA DIGITAL)
+    ====================================== -->
+    <section class="tab-panel" id="detonado" aria-labelledby="title-detonado">
+      <div class="section-header">
+        <span class="section-kicker">Guia Estilo Revista</span>
+        <h2 id="title-detonado">Detonado Completo</h2>
+        <div class="ornament dark" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+      </div>
+
+      <div class="tip-banner">
+        <strong>Dica de Banca:</strong> Use sempre o <em>Z-Targeting</em> para travar a câmera nos inimigos. Fale com os NPCs e lembre-se de que você pode voltar à infância devolvendo a Master Sword ao pedestal no Templo do Tempo.
+      </div>
+
+      <div class="walkthrough-list">
+        <!-- Fase 1 -->
+        <article class="guide-card">
+          <h3>Fase 1 — Kokiri Forest &amp; Grande Árvore Deku</h3>
+          <div class="detonado-box">
+            <div><strong>Item-chave:</strong> Kokiri Sword, Deku Shield e Slingshot</div>
+            <div><strong>Onde travam:</strong> Queimar teias usando Deku Sticks em tochas</div>
+            <div><strong>Truque do chefe:</strong> Acerte o olho de Queen Gohma no teto</div>
+          </div>
+          <ol>
+            <li>Fale com Navi e consiga a espada e o escudo na vila antes de entrar na árvore.</li>
+            <li>Dentro da masmorra, use o estilingue (Slingshot) e os gravetos em chamas para abrir passagens.</li>
+            <li><strong>Queen Gohma:</strong> Derrube-a com o estilingue quando o olho brilhar e finalize no chão. Recompensa: <em>Kokiri's Emerald</em>.</li>
+          </ol>
+        </article>
+
+        <!-- Fase 2 -->
+        <article class="guide-card">
+          <h3>Fase 2 — Castelo, Dodongo's Cavern &amp; Jabu-Jabu</h3>
+          <div class="detonado-box">
+            <div><strong>Item-chave:</strong> Zelda's Letter, Bombas e Boomerang</div>
+            <div><strong>Onde travam:</strong> Passar furtivamente pelos guardas do pátio</div>
+            <div><strong>Truque do chefe:</strong> Jogue bomba na boca de King Dodongo</div>
+          </div>
+          <ol>
+            <li>Atravesse Hyrule Field, infiltre-se no castelo e fale com a Princesa Zelda.</li>
+            <li>Em Death Mountain, use bombas para derrotar King Dodongo e conquistar o <em>Goron's Ruby</em>.</li>
+            <li>Em Zora's Domain, carregue a Princesa Ruto dentro de Jabu-Jabu e use o bumerangue contra Barinade. Recompensa: <em>Zora's Sapphire</em>.</li>
+          </ol>
+        </article>
+
+        <!-- Fase 3 -->
+        <article class="guide-card">
+          <h3>Fase 3 — Temple of Time (Salto de 7 Anos)</h3>
+          <div class="detonado-box">
+            <div><strong>Item-chave:</strong> Ocarina of Time e Master Sword</div>
+            <div><strong>Onde travam:</strong> Esquecer que dá para voltar a ser criança</div>
+            <div><strong>Regra de ouro:</strong> Devolva a espada ao altar quando precisar</div>
+          </div>
+          <ol>
+            <li>Encaixe as três Pedras Espirituais no altar e toque a <em>Song of Time</em>.</li>
+            <li>Puxe a Master Sword para avançar 7 anos e controlar o Link Adulto (arco e escudo metálico).</li>
+          </ol>
+        </article>
+
+        <!-- Fase 4 -->
+        <article class="guide-card">
+          <h3>Fase 4 — Templos da Floresta, Fogo e Água</h3>
+          <div class="detonado-box">
+            <div><strong>Itens-chave:</strong> Hookshot, Megaton Hammer e Longshot</div>
+            <div><strong>Onde travam:</strong> Níveis de água no Water Temple</div>
+            <div><strong>Truque dos chefes:</strong> Rebata energia de Phantom Ganon; use martelo em Volvagia</div>
+          </div>
+          <ol>
+            <li><strong>Forest Temple:</strong> Use o Hookshot e rebata as esferas de energia de Phantom Ganon como um jogo de tênis.</li>
+            <li><strong>Fire Temple:</strong> Liberte os Gorons e use o martelo para derrubar o dragão Volvagia.</li>
+            <li><strong>Water Temple:</strong> Anote os três níveis de água (baixo, médio e alto) e puxe o núcleo de Morpha com o Longshot.</li>
+          </ol>
+        </article>
+
+        <!-- Fase 5 -->
+        <article class="guide-card">
+          <h3>Fase 5 — Shadow Temple &amp; Spirit Temple</h3>
+          <div class="detonado-box">
+            <div><strong>Itens-chave:</strong> Lens of Truth e Mirror Shield</div>
+            <div><strong>Onde travam:</strong> Enxergar plataformas invisíveis e cruzar o deserto</div>
+            <div><strong>Truque dos chefes:</strong> Reflita a magia de Twinrova na outra bruxa</div>
+          </div>
+          <ol>
+            <li>Pegue a <em>Lens of Truth</em> em Kakariko para encarar Bongo Bongo no Templo da Sombra.</li>
+            <li>Siga as bandeiras no deserto até o Templo do Espírito e derrote as bruxas Twinrova usando o Mirror Shield.</li>
+          </ol>
+        </article>
+
+        <!-- Fase 6 -->
+        <article class="guide-card">
+          <h3>Fase 6 — Ganon's Castle &amp; Batalha Final</h3>
+          <div class="detonado-box">
+            <div><strong>Item-chave:</strong> Light Arrows e Master Sword</div>
+            <div><strong>Onde travam:</strong> Fuga cronometrada da torre</div>
+            <div><strong>Truque do chefe:</strong> Acerte flechas de luz quando Ganondorf cair</div>
+          </div>
+          <ol>
+            <li>Dissipar as barreiras temáticas usando arco, bombas, magia e itens adquiridos nos templos.</li>
+            <li><strong>Ganondorf:</strong> Rebata as esferas de energia, atordoe com Flechas de Luz e golpeie.</li>
+            <li><strong>Ganon:</strong> Após escapar dos escombros, mantenha distância das investidas e finalize com a espada sagrada quando Zelda abrir a brecha.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">The Legend of Zelda: Ocarina of Time</p>
+      <p class="footer-disclaimer">
+        Projeto editorial autoral feito por fã, sem fins comerciais e sem vínculo oficial com a Nintendo.
+        <em>The Legend of Zelda</em> e seus personagens são marcas registradas da Nintendo.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
